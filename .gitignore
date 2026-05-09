@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Données générées (trop lourdes pour Git)
+data/*.csv
+data/*.json
+data/*.jsonl
+
+# Poids de modèles HuggingFace (cache local)
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Résultats d'entraînement
+sft_results/
+mon_modele_sft/
+
+# Environnements
+.venv/
+venv/
+env/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb~
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

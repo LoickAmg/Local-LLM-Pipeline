@@ -1,0 +1,9 @@
+torch>=2.2.0
+transformers>=4.40.0
+datasets>=2.19.0
+scikit-learn>=1.4.0
+pandas>=2.0.0
+numpy>=1.26.0
+sentencepiece>=0.2.0   # CamemBERT tokenizer
+protobuf>=3.20.0       # Dépendance sentencepiece
+accelerate>=0.29.0     # device_map="auto"
